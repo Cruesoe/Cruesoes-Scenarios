@@ -14,6 +14,7 @@
 [/list]
 
 [h2]Compatibility[/h2]
+With Practical Pemmican, A Fresh Start's pemmican is scaled to match.
 Safe to add to an existing save. Don't remove it from a game started with one of its scenarios.
 
 [h2]Discord[/h2]

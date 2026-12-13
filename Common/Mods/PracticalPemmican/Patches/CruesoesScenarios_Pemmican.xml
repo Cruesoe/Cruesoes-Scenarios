@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- Practical Pemmican makes one pemmican worth sixteen. -->
+  <Operation Class="PatchOperationReplace">
+    <xpath>/Defs/ScenarioDef[defName="CruesoesScenarios_AFreshStart"]/scenario/parts/li[thingDef="Pemmican"]/count</xpath>
+    <value>
+      <count>15</count>
+    </value>
+  </Operation>
+</Patch>
