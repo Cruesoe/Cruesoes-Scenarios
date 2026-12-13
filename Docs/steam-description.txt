@@ -4,7 +4,7 @@
 [list]
 [*]A new scenario, A Fresh Start: three tribespeople aged 18 to 30, picked from eight, leave their village on foot to found a home of their own.
 [*]No research is completed at the start, not even a vanilla tribe's starting projects, so every discovery is still ahead of you.
-[*]The settlers start with a few tools, pemmican, herbal medicine, some silver and wood, and two animals bonded to them.
+[*]The settlers start with a few tools, pemmican, herbal medicine, some silver and wood, and a Labrador retriever bonded to one of them.
 [*]Children born in the colony grow up with tribal backstories, as in a vanilla tribal start.
 [*]With Royalty, the Empire treats the settlers as it treats vanilla player factions, not as a permanent enemy.
 [/list]
