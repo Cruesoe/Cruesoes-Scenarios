@@ -4,6 +4,7 @@
 [list]
 [*]A new scenario, A Fresh Start: three tribespeople aged 18 to 30, picked from eight, leave their village on foot to found a home of their own.
 [*]The settlers and the exile arrive in good health: no illness, old injuries, missing body parts or addictions.
+[*]A Fresh Start's settlers have no traits that stop them doing any kind of work.
 [*]No research is completed at the start, not even a vanilla tribe's starting projects, so every discovery is still ahead of you.
 [*]The settlers start with a few tools, pemmican, herbal medicine, some silver and wood, and a Labrador retriever bonded to one of them.
 [*]The Exile: one tribesperson aged 18 to 30, picked from eight, exiled for blasphemy, arriving on foot in good health with no research, no possessions and nothing but cloth tribal wear. With Ideology, the exile's ideoligion may take the Transhumanist meme, which a vanilla tribe can't.

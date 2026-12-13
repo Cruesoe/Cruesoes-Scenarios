@@ -26,6 +26,9 @@
         <li Class="CruesoesScenarios.Health.ScenPart_HealthyStart">
           <def>CruesoesScenarios_HealthyStart</def>
         </li>
+        <li Class="CruesoesScenarios.Traits.ScenPart_NoWorkDisablingTraits">
+          <def>CruesoesScenarios_NoWorkDisablingTraits</def>
+        </li>
         <li Class="ScenPart_StartingThing_Defined">
           <def>StartingThing_Defined</def>
           <thingDef>Silver</thingDef>
