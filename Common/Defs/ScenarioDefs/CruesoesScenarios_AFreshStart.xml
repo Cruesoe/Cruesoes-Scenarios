@@ -65,7 +65,7 @@
         </li>
         <li Class="ScenPart_GameStartDialog">
           <def>GameStartDialog</def>
-          <text>You have walked far beyond the last hunting grounds your elders ever named. Here, at last, there is no one to tell you how things must be done.\n\nYou have little more than the clothes on your backs, a few tools and the animals that followed you. You know the old ways: how to build a shelter, keep a fire and feed yourselves. Everything beyond that is yours to discover, and every field and every wall from here on will be your own.\n\nWelcome home.</text>
+          <text>You have walked far beyond the last hunting grounds your elders ever named. Here, at last, there is no one to tell you how things must be done.\n\nYou have little more than the clothes on your backs, a few tools and the dog that followed you. You know the old ways: how to build a shelter, keep a fire and feed yourselves. Everything beyond that is yours to discover, and every field and every wall from here on will be your own.\n\nWelcome home.</text>
           <closeSound>GameStartSting</closeSound>
         </li>
       </parts>
