@@ -19,6 +19,10 @@
           <def>PlayerPawnsArriveMethod</def>
           <method>Standing</method>
         </li>
+        <li Class="ScenPart_PawnFilter_Age">
+          <def>PawnFilter_Age</def>
+          <allowedAgeRange>18~30</allowedAgeRange>
+        </li>
         <li Class="ScenPart_StartingThing_Defined">
           <def>StartingThing_Defined</def>
           <thingDef>Silver</thingDef>
