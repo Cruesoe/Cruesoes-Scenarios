@@ -3,6 +3,7 @@
 Cruesoe's starting scenarios.
 
 - **A Fresh Start**: three tribespeople leave their village to found a home of their own. No research is completed, not even a vanilla tribe's starting projects, so every discovery is still ahead of them. The settlers arrive in good health. Children born in the colony grow up with tribal backstories, as in a vanilla tribal start.
+- **The Beginning** (with Vanilla Factions Expanded - Tribals): two people with no memory and nothing to their name, alone in a world that's already old. A married man and woman aged 18 to 30, with no family, no equipment and only some scattered wood, on the Wild Men faction. They start unable to sow, doctor or hunt: an intentionally hard start.
 
 ## Discord
 

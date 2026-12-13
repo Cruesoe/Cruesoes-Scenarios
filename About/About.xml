@@ -7,7 +7,7 @@
     <li>1.7</li>
   </supportedVersions>
   <packageId>cruesoe.scenarios</packageId>
-  <description>Cruesoe's starting scenarios. A Fresh Start: three tribespeople set out to found a home of their own, with no research completed, so every discovery is still ahead of them.</description>
+  <description>Cruesoe's starting scenarios. A Fresh Start: three tribespeople set out to found a home of their own, with no research completed, so every discovery is still ahead of them. The Beginning (needs Vanilla Factions Expanded - Tribals): a married man and woman with no memory and nothing to their name, alone in a world that's already old.</description>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>
@@ -18,5 +18,6 @@
   </modDependencies>
   <loadAfter>
     <li>brrainz.harmony</li>
+    <li>oskarpotocki.vfe.tribals</li>
   </loadAfter>
 </ModMetaData>
