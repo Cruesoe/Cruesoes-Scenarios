@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <PawnKindDef ParentName="BasePlayerPawnKind">
+    <defName>CruesoesScenarios_Exile</defName>
+    <label>exile</label>
+    <race>Human</race>
+    <defaultFactionDef>CruesoesScenarios_Exiles</defaultFactionDef>
+    <apparelRequired>
+      <li>Apparel_TribalA</li>
+    </apparelRequired>
+    <apparelAllowHeadgearChance>0</apparelAllowHeadgearChance>
+    <backstoryCryptosleepCommonality>0</backstoryCryptosleepCommonality>
+    <initialResistanceRange>9~15</initialResistanceRange>
+  </PawnKindDef>
+</Defs>

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>CruesoesScenarios_TheExile</defName>
+    <label>The Exile</label>
+    <description>The blood machines came for your village. You asked whether the old ways were wrong, and your tribe cast you out for blasphemy: alone, with no knowledge and nothing but the clothes on your back.\n\nWarning: you start with one person, no research and no possessions. It is extremely difficult.</description>
+    <scenario>
+      <summary>Exiled for blasphemy. One tribesperson, no knowledge, nothing but tribal wear. Extremely difficult.</summary>
+      <playerFaction>
+        <factionDef>CruesoesScenarios_Exiles</factionDef>
+      </playerFaction>
+      <parts>
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns">
+          <def>ConfigPage_ConfigureStartingPawns</def>
+          <pawnCount>1</pawnCount>
+          <pawnChoiceCount>8</pawnChoiceCount>
+        </li>
+        <li Class="ScenPart_PlayerPawnsArriveMethod">
+          <def>PlayerPawnsArriveMethod</def>
+          <method>Standing</method>
+        </li>
+        <li Class="ScenPart_PawnFilter_Age">
+          <def>PawnFilter_Age</def>
+          <allowedAgeRange>18~30</allowedAgeRange>
+        </li>
+        <li Class="ScenPart_NoPossessions">
+          <def>NoPossessions</def>
+        </li>
+        <li Class="ScenPart_GameStartDialog">
+          <def>GameStartDialog</def>
+          <text>The blood machines came for your village, as they came for your ancestors. You fought with spears and fire, and you watched them fail. When the smoke cleared, you asked the question no one dared ask: what if the old ways are wrong? What if the machines can only be answered with machines?\n\nThe elders called it blasphemy. They took your weapons, your name, and your place by the fire, and sent you into the wilds with nothing but the clothes on your back.\n\nYou know only one thing for certain. You are getting off this planet.</text>
+          <closeSound>GameStartSting</closeSound>
+        </li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+</Defs>
