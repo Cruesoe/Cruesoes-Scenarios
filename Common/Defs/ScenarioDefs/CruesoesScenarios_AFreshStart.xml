@@ -23,6 +23,9 @@
           <def>PawnFilter_Age</def>
           <allowedAgeRange>18~30</allowedAgeRange>
         </li>
+        <li Class="CruesoesScenarios.Health.ScenPart_HealthyStart">
+          <def>CruesoesScenarios_HealthyStart</def>
+        </li>
         <li Class="ScenPart_StartingThing_Defined">
           <def>StartingThing_Defined</def>
           <thingDef>Silver</thingDef>
