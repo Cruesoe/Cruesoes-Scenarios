@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Patch>
+  <!-- The Empire is permanently hostile to every faction not on this list; vanilla lists its own player factions. -->
+  <Operation Class="PatchOperationAdd">
+    <xpath>/Defs/FactionDef[defName="Empire"]/permanentEnemyToEveryoneExcept</xpath>
+    <value>
+      <li>CruesoesScenarios_Settlers</li>
+    </value>
+  </Operation>
+</Patch>

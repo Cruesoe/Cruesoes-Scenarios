@@ -1,0 +1,9 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFrameworks>net10.0</TargetFrameworks>
+    <RootNamespace>CruesoesScenarios</RootNamespace>
+    <AssemblyName>CruesoesScenarios</AssemblyName>
+    <Nullable>enable</Nullable>
+    <UnityModules>CoreModule</UnityModules>
+  </PropertyGroup>
+</Project>
