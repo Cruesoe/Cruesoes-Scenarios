@@ -1,4 +1,4 @@
-[b]Cruesoe's starting scenarios.[/b]
+[b]Three tribal starting scenarios: A Fresh Start, The Exile and The Beginning.[/b]
 
 [h2]Features[/h2]
 [list]
@@ -6,7 +6,7 @@
 [*]The settlers and the exile arrive in good health: no illness, old injuries, missing body parts or addictions.
 [*]A Fresh Start's settlers have no traits that stop them doing any kind of work.
 [*]No research is completed at the start, not even a vanilla tribe's starting projects, so every discovery is still ahead of you.
-[*]The settlers start with a few tools, pemmican, herbal medicine, some silver and wood, and a Labrador retriever bonded to one of them.
+[*]The settlers start with a wooden club, a steel knife and a short bow, pemmican, herbal medicine, some silver and wood, and a Labrador retriever bonded to one of them.
 [*]The Exile: one tribesperson aged 18 to 30, picked from eight, exiled for blasphemy, arriving on foot in good health with no research, no possessions and nothing but cloth tribal wear. With Ideology, the exile's ideoligion may take the Transhumanist meme, which a vanilla tribe can't.
 [*]With Vanilla Factions Expanded - Tribals, The Beginning: two people with no memory and nothing to their name, alone in a world that's already old. A married man and woman aged 18 to 30, picked from five, with no family, no equipment and only some scattered wood, on the Wild Men faction. They start unable to sow, doctor or hunt: an intentionally hard start.
 [*]In A Fresh Start and The Exile, children born in the colony grow up with tribal backstories, as in a vanilla tribal start.
@@ -14,8 +14,11 @@
 [/list]
 
 [h2]Compatibility[/h2]
-With Practical Pemmican, A Fresh Start's pemmican is scaled to match.
-Safe to add to an existing save. Don't remove it from a game started with one of its scenarios.
+[list]
+[*]With [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3618195343]Practical Pemmican[/url], A Fresh Start's pemmican is scaled to match.
+[*]The Beginning needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3079786283]Vanilla Factions Expanded - Tribals[/url]; the other two scenarios work without it.
+[*]Safe to add to an existing save. Don't remove it from a game started with one of its scenarios.
+[/list]
 
 [h2]Discord[/h2]
 Questions, bug reports and suggestions are welcome on [url=https://discord.gg/3Sfwq5C7np]Discord[/url].
