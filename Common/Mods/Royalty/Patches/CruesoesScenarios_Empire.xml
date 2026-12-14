@@ -5,6 +5,7 @@
     <xpath>/Defs/FactionDef[defName="Empire"]/permanentEnemyToEveryoneExcept</xpath>
     <value>
       <li>CruesoesScenarios_Settlers</li>
+      <li>CruesoesScenarios_Exiles</li>
     </value>
   </Operation>
 </Patch>

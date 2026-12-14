@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ScenPartDef>
+    <defName>CruesoesScenarios_NoWorkDisablingTraits</defName>
+    <label>no work-disabling traits</label>
+    <description>Starting people have no traits that stop them doing any kind of work.</description>
+    <scenPartClass>CruesoesScenarios.Traits.ScenPart_NoWorkDisablingTraits</scenPartClass>
+    <category>PlayerPawnFilter</category>
+    <maxUses>1</maxUses>
+    <canBeRandomlyAdded>false</canBeRandomlyAdded>
+    <summaryPriority>453</summaryPriority>
+  </ScenPartDef>
+</Defs>

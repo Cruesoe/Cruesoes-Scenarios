@@ -5,5 +5,7 @@
     <li>Common</li>
     <li>1.7</li>
     <li IfModActive="Ludeon.RimWorld.Royalty">Common/Mods/Royalty</li>
+    <li IfModActive="oskarpotocki.vfe.tribals">Common/Mods/VFETribals</li>
+    <li IfModActive="ETRT.PracticalPemmican">Common/Mods/PracticalPemmican</li>
   </v1.7>
 </loadFolders>

@@ -4,6 +4,7 @@ Source/obj/
 *.user
 *.suo
 *.pdb
+Tools/Screenshots/
 
 Directory.Build.props
 Directory.Build.targets

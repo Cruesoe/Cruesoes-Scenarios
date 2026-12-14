@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ScenPartDef>
+    <defName>CruesoesScenarios_HealthyStart</defName>
+    <label>healthy start</label>
+    <description>Starting people arrive free of illness, old injuries, missing body parts and addictions.</description>
+    <scenPartClass>CruesoesScenarios.Health.ScenPart_HealthyStart</scenPartClass>
+    <category>PlayerPawnModifier</category>
+    <maxUses>1</maxUses>
+    <canBeRandomlyAdded>false</canBeRandomlyAdded>
+    <summaryPriority>455</summaryPriority>
+  </ScenPartDef>
+</Defs>
