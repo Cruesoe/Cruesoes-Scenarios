@@ -1,16 +1,32 @@
 [b]Three tribal starting scenarios: A Fresh Start, The Exile and The Beginning.[/b]
 
-[h2]Features[/h2]
+[h2]A Fresh Start[/h2]
+Three tribespeople leave their crowded village on foot to found a home of their own.
 [list]
-[*]A new scenario, A Fresh Start: three tribespeople aged 18 to 30, picked from eight, leave their village on foot to found a home of their own.
-[*]The settlers and the exile arrive in good health: no illness, old injuries, missing body parts or addictions.
-[*]A Fresh Start's settlers have no traits that stop them doing any kind of work.
+[*]Pick three settlers aged 18 to 30 from eight. They arrive in good health: no illness, old injuries, missing body parts or addictions.
+[*]None of them has a trait that stops them doing any kind of work.
 [*]No research is completed at the start, not even a vanilla tribe's starting projects, so every discovery is still ahead of you.
-[*]The settlers start with a wooden club, a steel knife and a short bow, pemmican, herbal medicine, some silver and wood, and a Labrador retriever bonded to one of them.
-[*]The Exile: one tribesperson aged 18 to 30, picked from eight, exiled for blasphemy, arriving on foot in good health with no research, no possessions and nothing but cloth tribal wear. With Ideology, the exile's ideoligion may take the Transhumanist meme, which a vanilla tribe can't.
-[*]With Vanilla Factions Expanded - Tribals, The Beginning: two people with no memory and nothing to their name, alone in a world that's already old. A married man and woman aged 18 to 30, picked from five, with no family, no equipment and only some scattered wood, on the Wild Men faction. They start unable to sow, doctor or hunt: an intentionally hard start.
-[*]In A Fresh Start and The Exile, children born in the colony grow up with tribal backstories, as in a vanilla tribal start.
-[*]With Royalty, the Empire treats the settlers and exiles as it treats vanilla player factions, not as a permanent enemy.
+[*]They bring a wooden club, a steel knife and a short bow, pemmican, herbal medicine, some silver and wood, and a Labrador retriever bonded to one of them.
+[*]Children born in the colony grow up with tribal backstories, as in a vanilla tribal start.
+[*]With Royalty, the Empire treats the colony as it treats a vanilla player faction, not as a permanent enemy.
+[/list]
+
+[h2]The Exile[/h2]
+Cast out of your tribe for blasphemy, you set out alone. An extremely difficult start.
+[list]
+[*]Pick one tribesperson aged 18 to 30 from eight. They arrive on foot in good health.
+[*]There is no research, no possessions and nothing but cloth tribal wear.
+[*]With Ideology, the exile's ideoligion may take the Transhumanist meme, which a vanilla tribe can't.
+[*]Children born in the colony grow up with tribal backstories, as in a vanilla tribal start.
+[*]With Royalty, the Empire treats the exile as it treats a vanilla player faction, not as a permanent enemy.
+[/list]
+
+[h2]The Beginning[/h2]
+Two people with no memory and nothing to their name, alone in a world that's already old. Needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3079786283]Vanilla Factions Expanded - Tribals[/url].
+[list]
+[*]Pick a married man and woman aged 18 to 30 from five, on the Wild Men faction.
+[*]They have no family and no equipment, only some scattered wood.
+[*]They start unable to sow, doctor or hunt: an intentionally hard start.
 [/list]
 
 [h2]Compatibility[/h2]
