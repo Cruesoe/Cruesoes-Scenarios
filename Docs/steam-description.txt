@@ -45,7 +45,8 @@ With a mod pack's configs mod, the scenario that suits the pack is marked as the
 [list]
 [*]Genesis: The Beginning
 [*]Exodus: The Exile
-[*]Our Little Colony: A Fresh Start, or The Old Keep with Medieval Overhaul
+[*]Our Little Colony: A Fresh Start
+[*]Our Little Kingdom: The Old Keep
 [/list]
 
 [h2]Compatibility[/h2]
