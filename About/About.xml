@@ -1,13 +1,15 @@
 <?xml version="1.0" encoding="utf-8"?>
 <ModMetaData>
-  <name>Cruesoe's Scenarios</name>
+  <name>Ascension Scenarios</name>
   <author>Cruesoe</author>
   <modVersion>261214</modVersion>
   <supportedVersions>
     <li>1.7</li>
   </supportedVersions>
   <packageId>cruesoe.scenarios</packageId>
-  <description>Cruesoe's starting scenarios. A Fresh Start: three tribespeople set out to found a home of their own, with no research completed, so every discovery is still ahead of them. The Exile: one tribesperson, exiled for blasphemy, starts with no knowledge and nothing but tribal wear. The Beginning (needs Vanilla Factions Expanded - Tribals): a married man and woman with no memory and nothing to their name, alone in a world that's already old.</description>
+  <description>Starting scenarios for Cruesoe's mod packs. A Fresh Start: three tribespeople set out to found a home of their own, with no research completed, so every discovery is still ahead of them. The Exile: one tribesperson, exiled for blasphemy, starts with no knowledge and nothing but tribal wear. The Beginning (needs Vanilla Factions Expanded - Tribals): a married man and woman with no memory and nothing to their name, alone in a world that's already old.
+
+With the configs mod of Genesis, Exodus or Our Little Colony, the scenario that suits the pack is marked as the suggested start, at the top of the scenario list.</description>
   <modDependencies>
     <li>
       <packageId>brrainz.harmony</packageId>

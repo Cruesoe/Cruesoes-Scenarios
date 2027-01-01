@@ -4,6 +4,13 @@
     <defName>CruesoesScenarios_TheExile</defName>
     <label>The Exile</label>
     <description>The blood machines came for your village. You asked whether the old ways were wrong, and your tribe cast you out for blasphemy: alone, with no knowledge and nothing but the clothes on your back.\n\nWarning: you start with one person, no research and no possessions. It is extremely difficult.</description>
+    <modExtensions>
+      <li Class="CruesoesScenarios.Packs.SuggestedForPacks">
+        <packageIds>
+          <li>cruesoe.exodusconfigs</li>
+        </packageIds>
+      </li>
+    </modExtensions>
     <scenario>
       <summary>Exiled for blasphemy. One tribesperson, no knowledge, nothing but tribal wear. Extremely difficult.</summary>
       <playerFaction>

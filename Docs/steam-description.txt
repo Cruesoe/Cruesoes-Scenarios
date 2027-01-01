@@ -29,6 +29,14 @@ Two people with no memory and nothing to their name, alone in a world that's alr
 [*]They start unable to sow, doctor or hunt: an intentionally hard start.
 [/list]
 
+[h2]Suggested starts[/h2]
+With a mod pack's configs mod, the scenario that suits the pack is marked as the suggested start, at the top of the scenario list.
+[list]
+[*]Genesis: The Beginning
+[*]Exodus: The Exile
+[*]Our Little Colony: A Fresh Start
+[/list]
+
 [h2]Compatibility[/h2]
 [list]
 [*]With [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3618195343]Practical Pemmican[/url], A Fresh Start's pemmican is scaled to match.
