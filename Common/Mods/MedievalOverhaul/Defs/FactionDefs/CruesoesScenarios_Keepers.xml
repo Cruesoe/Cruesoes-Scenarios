@@ -1,0 +1,49 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <FactionDef ParentName="PlayerFactionBase">
+    <defName>CruesoesScenarios_Keepers</defName>
+    <label>Keepers</label>
+    <description>Four friends who left their village for adventure and made their home in a ruined castle.</description>
+    <isPlayer>true</isPlayer>
+    <pawnSingular>settler</pawnSingular>
+    <pawnsPlural>settlers</pawnsPlural>
+    <basicMemberKind>CruesoesScenarios_Keeper</basicMemberKind>
+    <techLevel>Medieval</techLevel>
+    <factionNameMaker>NamerFactionTribal</factionNameMaker>
+    <settlementNameMaker>NamerSettlementTribal</settlementNameMaker>
+    <playerInitialSettlementNameMaker>NamerInitialSettlementColony</playerInitialSettlementNameMaker>
+    <allowedCultures>
+      <li>DankPyon_OldWorlder</li>
+    </allowedCultures>
+    <backstoryFilters>
+      <li>
+        <categories>
+          <li>Tribal</li>
+        </categories>
+      </li>
+    </backstoryFilters>
+    <factionIconPath>WorldObjects/Castle</factionIconPath>
+    <settlementTexturePath>WorldObjects/MedievalSettlement</settlementTexturePath>
+    <forageabilityFactor>1.7</forageabilityFactor>
+    <startingResearchTags>
+      <li>DankPyon_MedievalStart</li>
+      <li>TribalStart</li>
+    </startingResearchTags>
+    <startingTechprintsResearchTags>
+      <li>TribalStart</li>
+      <li>TribalStartTechprints</li>
+    </startingTechprintsResearchTags>
+    <apparelStuffFilter>
+      <thingDefs>
+        <li>Cloth</li>
+        <li>DankPyon_IronIngot</li>
+      </thingDefs>
+    </apparelStuffFilter>
+    <recipePrerequisiteTags>
+      <li>Tribal</li>
+    </recipePrerequisiteTags>
+    <modExtensions>
+      <li Class="CruesoesScenarios.Tribal.TribalPlayerFaction" />
+    </modExtensions>
+  </FactionDef>
+</Defs>

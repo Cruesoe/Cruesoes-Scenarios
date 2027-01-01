@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Defs>
+  <ScenarioDef ParentName="ScenarioBase">
+    <defName>CruesoesScenarios_TheOldKeep</defName>
+    <label>The Old Keep</label>
+    <description>The four of you grew up on stories of the old keep beyond the hills: who built it, who lost it, what might still be walking its halls. Everyone else was happy to leave it at stories. You wanted to see it for yourselves, and you wanted a place of your own, where nobody could tell you what to do with your lives.\n\nSo one spring morning you packed what you had and set off together. Half the roof is gone, the walls are broken and the forest has reached the gate. It is the finest thing any of you has ever seen.</description>
+    <modExtensions>
+      <li Class="CruesoesScenarios.Packs.SuggestedForPacks">
+        <packageIds>
+          <li>cruesoe.ourlittlecolonyconfigs</li>
+        </packageIds>
+      </li>
+    </modExtensions>
+    <scenario>
+      <summary>Four friends seeking adventure, and a ruined castle to call their own.</summary>
+      <playerFaction>
+        <factionDef>CruesoesScenarios_Keepers</factionDef>
+      </playerFaction>
+      <parts>
+        <li Class="ScenPart_ConfigPage_ConfigureStartingPawns">
+          <def>ConfigPage_ConfigureStartingPawns</def>
+          <pawnCount>4</pawnCount>
+          <pawnChoiceCount>8</pawnChoiceCount>
+        </li>
+        <li Class="VEF.Planet.ScenPart_ArriveAtEdge">
+          <def>VFEC_PlayerPawnsArriveMethodEdge</def>
+        </li>
+        <li Class="KCSG.ScenPart_AddStartingStructure">
+          <def>VFEC_AddStartingStructure</def>
+          <structureLabel>A ruined castle</structureLabel>
+          <nearMapCenter>true</nearMapCenter>
+          <chooseFrom>
+            <li>DankPyon_StartingCastle</li>
+          </chooseFrom>
+        </li>
+        <li Class="ScenPart_PawnFilter_Age">
+          <def>PawnFilter_Age</def>
+          <allowedAgeRange>18~30</allowedAgeRange>
+        </li>
+        <li Class="CruesoesScenarios.Health.ScenPart_HealthyStart">
+          <def>CruesoesScenarios_HealthyStart</def>
+        </li>
+        <li Class="ScenPart_NoPossessions">
+          <def>NoPossessions</def>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>Silver</thingDef>
+          <count>200</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>DankPyon_SmokedMeat</thingDef>
+          <count>60</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>DankPyon_Ale</thingDef>
+          <count>16</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>MedicineHerbal</thingDef>
+          <count>20</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>DankPyon_ComponentBasic</thingDef>
+          <count>10</count>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>Bow_Short</thingDef>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>DankPyon_MeleeWeapon_Hatchet</thingDef>
+          <stuff>DankPyon_IronIngot</stuff>
+        </li>
+        <li Class="ScenPart_StartingThing_Defined">
+          <def>StartingThing_Defined</def>
+          <thingDef>MeleeWeapon_Knife</thingDef>
+          <stuff>DankPyon_IronIngot</stuff>
+        </li>
+        <li Class="ScenPart_StartingAnimal">
+          <def>StartingAnimal</def>
+          <animalKind>Horse</animalKind>
+          <count>1</count>
+        </li>
+        <li Class="ScenPart_ScatterThingsNearPlayerStart">
+          <def>ScatterThingsNearPlayerStart</def>
+          <thingDef>DankPyon_IronIngot</thingDef>
+          <count>300</count>
+        </li>
+        <li Class="ScenPart_ScatterThingsNearPlayerStart">
+          <def>ScatterThingsNearPlayerStart</def>
+          <thingDef>WoodLog</thingDef>
+          <count>300</count>
+        </li>
+        <li Class="ScenPart_GameStartDialog">
+          <def>GameStartDialog</def>
+          <text>The keep is just as the old stories said: broken walls, an open gate and nobody home.\n\nYou have a horse, a few tools and each other. There is a roof to mend, a hearth to light and a great deal of sweeping to do, and beyond the walls is a whole country none of you has ever seen.\n\nWelcome home.</text>
+          <closeSound>GameStartSting</closeSound>
+        </li>
+      </parts>
+    </scenario>
+  </ScenarioDef>
+</Defs>

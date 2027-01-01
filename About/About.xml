@@ -7,7 +7,7 @@
     <li>1.7</li>
   </supportedVersions>
   <packageId>cruesoe.scenarios</packageId>
-  <description>Starting scenarios for Cruesoe's mod packs. A Fresh Start: three tribespeople set out to found a home of their own, with no research completed, so every discovery is still ahead of them. The Exile: one tribesperson, exiled for blasphemy, starts with no knowledge and nothing but tribal wear. The Beginning (needs Vanilla Factions Expanded - Tribals): a married man and woman with no memory and nothing to their name, alone in a world that's already old.
+  <description>Starting scenarios for Cruesoe's mod packs. A Fresh Start: three tribespeople set out to found a home of their own, with no research completed, so every discovery is still ahead of them. The Exile: one tribesperson, exiled for blasphemy, starts with no knowledge and nothing but tribal wear. The Beginning (needs Vanilla Factions Expanded - Tribals): a married man and woman with no memory and nothing to their name, alone in a world that's already old. The Old Keep (needs Medieval Overhaul): four friends seeking adventure make their home in a ruined castle.
 
 With the configs mod of Genesis, Exodus or Our Little Colony, the scenario that suits the pack is marked as the suggested start, at the top of the scenario list.</description>
   <modDependencies>
@@ -21,5 +21,6 @@ With the configs mod of Genesis, Exodus or Our Little Colony, the scenario that 
   <loadAfter>
     <li>brrainz.harmony</li>
     <li>oskarpotocki.vfe.tribals</li>
+    <li>dankpyon.medieval.overhaul</li>
   </loadAfter>
 </ModMetaData>
