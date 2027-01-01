@@ -1,7 +1,0 @@
-<?xml version="1.0" encoding="utf-8"?>
-<Patch>
-  <!-- With Medieval Overhaul, The Old Keep is suggested in place of A Fresh Start. -->
-  <Operation Class="PatchOperationRemove">
-    <xpath>/Defs/ScenarioDef[defName="CruesoesScenarios_AFreshStart"]/modExtensions/li[@Class="CruesoesScenarios.Packs.SuggestedForPacks"]</xpath>
-  </Operation>
-</Patch>
