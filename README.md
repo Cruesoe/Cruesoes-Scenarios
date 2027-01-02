@@ -7,7 +7,7 @@ Starting scenarios for Cruesoe's mod packs.
 - **The Beginning** (with Vanilla Factions Expanded - Tribals): two people with no memory and nothing to their name, alone in a world that's already old. A married man and woman aged 18 to 30, with no family, no equipment and only some scattered wood, on the Wild Men faction. They start unable to sow, doctor or hunt: an intentionally hard start.
 - **The Old Keep** (with Medieval Overhaul): four friends seeking adventure, aged 18 to 30 and in good health, make their home in a ruined castle. A medieval start with simple tools, a horse and a little silver.
 
-In Cruesoe's mod packs, the scenario that suits the pack is marked as the suggested start, at the top of the scenario list: The Beginning for Genesis, The Exile for Exodus, A Fresh Start for Our Little Colony and The Old Keep for Our Little Kingdom.
+In Cruesoe's mod packs, the scenario that suits the pack is marked as the suggested start, at the top of the scenario list: The Beginning for Genesis, The Exile for Exodus and A Fresh Start for Our Little Colony.
 
 ## Discord
 
