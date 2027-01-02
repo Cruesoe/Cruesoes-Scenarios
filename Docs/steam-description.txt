@@ -1,4 +1,4 @@
-[b]Three tribal starting scenarios: A Fresh Start, The Exile and The Beginning.[/b]
+[b]Four starting scenarios: A Fresh Start, The Exile, The Beginning and The Old Keep.[/b]
 
 [h2]A Fresh Start[/h2]
 Three tribespeople leave their crowded village on foot to found a home of their own.
@@ -29,10 +29,29 @@ Two people with no memory and nothing to their name, alone in a world that's alr
 [*]They start unable to sow, doctor or hunt: an intentionally hard start.
 [/list]
 
+[h2]The Old Keep[/h2]
+Four friends seeking adventure, and a ruined castle to call their own. Needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3219596926]Medieval Overhaul[/url].
+[list]
+[*]Pick four friends aged 18 to 30 from eight. They arrive in good health, with no titles and no land.
+[*]A ruined castle stands at the middle of the map, ready to be repaired.
+[*]The colony starts in the medieval era.
+[*]They bring a short bow, a hatchet, a knife, a horse, smoked meat, ale, herbal medicine, basic components, iron, wood and a little silver.
+[*]Children born in the colony grow up with tribal backstories, as in a vanilla tribal start.
+[*]With Royalty, the Empire treats the colony as it treats a vanilla player faction, not as a permanent enemy.
+[/list]
+
+[h2]Suggested starts[/h2]
+With a mod pack's configs mod, the scenario that suits the pack is marked as the suggested start, at the top of the scenario list.
+[list]
+[*]Genesis: The Beginning
+[*]Exodus: The Exile
+[*]Our Little Colony: A Fresh Start
+[/list]
+
 [h2]Compatibility[/h2]
 [list]
 [*]With [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3618195343]Practical Pemmican[/url], A Fresh Start's pemmican is scaled to match.
-[*]The Beginning needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3079786283]Vanilla Factions Expanded - Tribals[/url]; the other two scenarios work without it.
+[*]The Beginning needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3079786283]Vanilla Factions Expanded - Tribals[/url]; The Old Keep needs [url=https://steamcommunity.com/sharedfiles/filedetails/?id=3219596926]Medieval Overhaul[/url]. The other two scenarios work without either.
 [*]Safe to add to an existing save. Don't remove it from a game started with one of its scenarios.
 [/list]
 

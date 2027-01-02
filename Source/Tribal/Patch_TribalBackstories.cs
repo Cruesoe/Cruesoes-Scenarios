@@ -35,7 +35,7 @@ public static class Patch_TribalBackstories
         }
         if (found == 0)
         {
-            Log.Warning($"[Cruesoe's Scenarios] No tribe check found in {original.DeclaringType?.Name}.{original.Name}; children in tribal scenarios may get colonist backstories.");
+            Log.Warning($"[Ascension Scenarios] No tribe check found in {original.DeclaringType?.Name}.{original.Name}; children in tribal scenarios may get colonist backstories.");
         }
     }
 
